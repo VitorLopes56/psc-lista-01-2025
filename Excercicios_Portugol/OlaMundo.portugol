@@ -1,0 +1,4 @@
+algoritimo "OlaMundo"
+inicio
+    escreva("Olá, mundo")
+fimalgoritmo
